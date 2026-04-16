@@ -1,0 +1,16 @@
+# MultilinearPCA Python版本依赖
+
+# 核心依赖
+numpy>=1.19.0
+scipy>=1.5.0
+
+# 可选依赖（用于深度学习集成）
+torch>=1.8.0
+torchvision>=0.9.0
+
+# 可选依赖（用于传统机器学习对比）
+scikit-learn>=0.24.0
+
+# 可选依赖（用于数据加载和可视化）
+matplotlib>=3.3.0
+h5py>=3.0.0
